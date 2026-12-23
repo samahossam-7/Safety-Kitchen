@@ -1,5 +1,10 @@
 # 🍳 Safety Kitchen
 
+![Platform](https://img.shields.io/badge/Platform-ESP32-blue)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-orange)
+![IDE](https://img.shields.io/badge/IDE-Arduino-00979D)
+![IoT](https://img.shields.io/badge/IoT-Blynk-green)
+
 An IoT-based smart kitchen safety system designed to improve home safety by detecting gas leaks, fire, and abnormal temperature in real time using ESP32.
 
 ---
