@@ -91,6 +91,13 @@ The system automatically sends an email notification when dangerous conditions s
 ![](images/email-alert.jpg)
 
 ---
+## 🎥 Demo Video
+
+Watch the project demonstration on YouTube:
+
+▶️ **[Safety Kitchen Demo](https://youtu.be/0x_wtLYVE0k)**
+
+This video demonstrates the complete system, including gas leak detection, flame detection, temperature monitoring, real-time monitoring through the Blynk mobile application and web dashboard, mobile notifications, and email alerts.
 
 ## ⚙️ How It Works
 
